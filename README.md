@@ -66,7 +66,7 @@ This project helped in understanding:
 
 ## Internship Details
 
-- **Name:** Rohith K
+- **Name:** Aryan Gowda
 - **Company:** CODTECH IT SOLUTIONS
 - **Intern ID:** CTIS6787
 
