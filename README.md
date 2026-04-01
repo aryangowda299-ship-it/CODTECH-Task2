@@ -1,9 +1,15 @@
-# Real-Time Chat Application
+## Real-Time Chat Application
 
 This project is a **Real-Time Chat Application** developed as part of my internship work at **CODTECH IT SOLUTIONS**. The application allows multiple users to exchange messages instantly through a simple and responsive chat interface powered by **React**, **Vite**, and **WebSocket** technology.
 
 The project demonstrates the implementation of real-time communication between users, live message broadcasting, connection status updates, local message storage, and a clean user-friendly interface. It is designed to show how modern frontend tools can be integrated with a lightweight Node.js WebSocket server to build interactive web applications.
 
+## Internship Details
+
+- **Name:** Aryan Gowda
+- **Company:** CODTECH IT SOLUTIONS
+- **Intern ID:**CTIS6840
+- 
 ## Features
 
 - Real-time messaging using WebSocket
@@ -64,11 +70,6 @@ This project helped in understanding:
 - Local storage handling in the browser
 - Building responsive UI with reusable components
 
-## Internship Details
-
-- **Name:** Aryan Gowda
-- **Company:** CODTECH IT SOLUTIONS
-- **Intern ID:** CTIS6787
 
 ## Conclusion
 
